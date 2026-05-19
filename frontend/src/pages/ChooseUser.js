@@ -36,7 +36,7 @@ const ChooseUser = ({ visitor }) => {
   const navigate = useNavigate();
 
   // Demo password for guest mode login
-  const password = "123456";
+  // const password = "mahi123";
 
   // Extract user authentication state from Redux
   const { status, currentUser, currentRole } = useSelector(state => state.user);
@@ -58,7 +58,8 @@ const ChooseUser = ({ visitor }) => {
     if (user === "Admin") {
       if (visitor === "guest") {
         // Guest mode: auto-login with admin demo credentials
-        const email = "monayemhossain347@gmail.com";
+        const email = "afmahi192@gmail.com";
+        const password = "mahi123";
         const fields = { email, password };
         setLoader(true);
         dispatch(loginUser(fields, user));
@@ -69,7 +70,8 @@ const ChooseUser = ({ visitor }) => {
       if (visitor === "guest") {
         // Guest mode: auto-login with student demo credentials
         const rollNum = "2";
-        const studentName = "taha";
+        const studentName = "Mahi";
+        const password = "mahi123";
         const fields = { rollNum, studentName, password };
         setLoader(true);
         dispatch(loginUser(fields, user));
@@ -79,7 +81,8 @@ const ChooseUser = ({ visitor }) => {
     } else if (user === "Teacher") {
       if (visitor === "guest") {
         // Guest mode: auto-login with teacher demo credentials
-        const email = "meshkat@gmail.com";
+        const email = "allaraf585@gmail.com";
+        const password = "mahi123";
         const fields = { email, password };
         setLoader(true);
         dispatch(loginUser(fields, user));
